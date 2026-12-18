@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Mohamed Jama
 
-<!--
-**mohamedhersijama/mohamedhersijama** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+PhD candidate in Economics at Nottingham Business School, Nottingham Trent University.
 
-Here are some ideas to get you started:
+## Research
+I study cross-border mergers and acquisitions: how the governance quality of the
+acquirer's country, and climate and geopolitical risk, shape post-acquisition
+operating performance.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Teaching
+- Economics and Data Analysis for Managers (EDAM), NTU · Hourly Paid Lecturer
+- ECON31300 Money and Risk, NTU · Seminar tutor
+- Applied Stata for PhD Researchers, NBS · Workshop series (2027), materials coming soon
+
+## Tools
+Stata · Python
+
+## Links
+[NTU profile](https://www.ntu.ac.uk/about-us/staff-directory/staff-profile-dynamic?assetid=2913776) ·
+[ORCID](https://orcid.org/0009-0001-4989-9315) · m_hersi@live.com
