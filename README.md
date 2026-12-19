@@ -1,4 +1,4 @@
-# Hi, I'm Mohamed Jama
+# Mohamed Jama
 
 PhD candidate in Economics at Nottingham Business School, Nottingham Trent University.
 
